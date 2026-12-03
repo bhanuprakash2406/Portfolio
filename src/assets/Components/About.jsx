@@ -4,8 +4,9 @@ import profile from '../Image/Profile.png'
 import { LuDownload } from "react-icons/lu";
 import { FiGithub } from "react-icons/fi";
 import { FaLinkedinIn } from "react-icons/fa";
-import { SiIndeed } from "react-icons/si";
 import { FaWhatsapp } from "react-icons/fa";
+import guvi from "../Image/guvii.png"
+import resume from "../Image/Bhanu_Prakash_MERN_Developer_Resume.pdf"
 
 const About = ({ active }) => {
 
@@ -13,20 +14,37 @@ const About = ({ active }) => {
     <section id='about'>
       <div className='about'>
         <div className='section-profile'>
-          <img src={profile} alt='about' />
-            <ul>
-              <li><a href='https://github.com/bhanuprakash2406' target='_blank' rel='noopener noreferrer'><FiGithub /></a></li>
-              <li><a href='https://www.linkedin.com/in/bhanuprakash-karuru/' target='_blank' rel='noopener noreferrer'><FaLinkedinIn /></a></li>
-              <li><a href='https://profile.indeed.com/?hl=en_IN&co=IN&from=gnav-menu-homepage' target='_blank' rel='noopener noreferrer'><SiIndeed /></a></li>
-              <li><a href='https://wa.me/916301003350' target='_blank' rel='noopener noreferrer'><FaWhatsapp /></a></li>
-            </ul>
+          <img className="profile-photo" src={profile} alt="Bhanuprakash" />
+
+          <ul>
+            <li>
+              <a href="https://github.com/bhanuprakash2406" target="_blank" rel="noopener noreferrer">
+                <FiGithub />
+              </a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/bhanuprakash-karuru/" target="_blank" rel="noopener noreferrer">
+                <FaLinkedinIn />
+              </a>
+            </li>
+            <li>
+              <a href="https://www.guvi.in/bhanuprakash260648435" target="_blank" rel="noopener noreferrer">
+                <img className="guvi-logo" src={guvi} alt="GUVI" />
+              </a>
+            </li>
+            <li>
+              <a href="https://wa.me/916301003350" target="_blank" rel="noopener noreferrer">
+                <FaWhatsapp />
+              </a>
+            </li>
+          </ul>
         </div>
         <div className='section-details'>
           <h2>
             I am a MERN Stack Developer & Data Analyst
           </h2>
           <p>
-            Hi, I'm Bhanuprakash. I am a MERN Stack Developer and Data Analyst with a Master of Computer Applications (MCA) degree. I enjoy building web applications and working with data to solve real-world problems.          
+            Hi, I'm Bhanuprakash. I am a MERN Stack Developer and Data Analyst with a Master of Computer Applications (MCA) degree. I enjoy building web applications and working with data to solve real-world problems.
           </p>
           <p>
             As a MERN Stack Developer, I work with MongoDB, Express.js, React.js, and Node.js. I have experience building full-stack applications, creating REST APIs, implementing authentication, managing databases, and developing responsive user interfaces.
@@ -40,7 +58,7 @@ const About = ({ active }) => {
           <a href='#portfolio' className={active === 'portfolio' ? 'active' : ''}>
             My Projects
           </a>
-          <a href={""} download className="btn btn-primary">
+          <a href={resume} download className="btn btn-primary">
             <LuDownload /> Download CV
           </a>
         </div>

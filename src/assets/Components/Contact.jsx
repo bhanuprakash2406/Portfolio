@@ -6,7 +6,7 @@ import '../Style/Contact.css'
 import { TfiEmail } from "react-icons/tfi";
 import { CiLocationOn } from "react-icons/ci";
 import { FiPhoneOutgoing } from "react-icons/fi";
-import guvi from "../Image/guvii.png"
+import guvi from "../Image/guvi.png"
 import Form from './Form';
 
 const Contact = () => {
