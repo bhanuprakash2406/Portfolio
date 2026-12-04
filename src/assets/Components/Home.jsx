@@ -9,11 +9,11 @@ const Home = () => {
         <div className="home-container">
           <h1>Hello, I'm Bhanuprakash</h1>
           <p>
-            I am a MERN Stack Developer and Data Analyst with a Master of Computer Applications (MCA) degree. I enjoy developing responsive web applications using MongoDB, Express.js, React.js, and Node.js.
+            I'm a MERN Stack Developer with an MCA degree, passionate about building responsive and user-friendly web applications. I enjoy turning ideas into practical solutions using modern web technologies.
             <br/>
           </p>
           <p>  
-            I also have skills in data analysis using Excel, MySQL, Python, and Power BI. I am passionate about learning new technologies, solving real-world problems, building useful applications, and improving my skills through practical projects.
+            Currently, I'm enhancing my full-stack development skills through hands-on internship experience. I love exploring new tools, writing clean code, and creating meaningful digital experiences.
           </p>
           <a href="mailto:bhanuprakash2606@gmail.com">Say Hello</a>
         </div>
