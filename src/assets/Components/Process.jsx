@@ -1,9 +1,11 @@
 import React from 'react'
 import '../Style/Process.css'
-import { MdOutlineCoPresent } from "react-icons/md";
-import { FaCode } from "react-icons/fa6";
-import { FaFigma } from "react-icons/fa";
-import { IoRocketOutline } from "react-icons/io5";
+import {
+  LuClipboardList,
+  LuCode,
+  LuDatabase,
+  LuRocket
+} from "react-icons/lu";
 
 const Process = () => {
   return (
@@ -27,28 +29,28 @@ const Process = () => {
         </div>
         <div className='group'>
           <div className='process-container'>
-            <MdOutlineCoPresent className='icon' />
+            <LuClipboardList className='icon' />
             <h1>1. Research & Planning</h1>
             <p>
               Understand project requirements, identify key features, and plan the application structure and development approach.
             </p>
           </div>
           <div className='process-container'>
-            <FaFigma className='icon' />
+            <LuCode className='icon' />
             <h1>2. Frontend Development</h1>
             <p>
               Build responsive and interactive user interfaces using React.js, JavaScript, HTML5, and CSS3.
             </p>
           </div>
           <div className='process-container'>
-            <FaCode className='icon' />
-            <h1>3. Backend & Database Development</h1>
+            <LuDatabase className='icon' />
+            <h1>3. Backend & Database</h1>
             <p>
               Develop REST APIs, implement authentication, and manage application data using Node.js, Express.js, and MongoDB.
             </p>
           </div>
           <div className='process-container'>
-            <IoRocketOutline className='icon' />
+            <LuRocket className='icon' />
             <h1>4. Testing & Deployment</h1>
             <p>
               Test application functionality, debug errors, improve responsiveness, and deploy applications for real-world use.
