@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap');
+
 #services {
   background: #ffffff;
     background: linear-gradient(129deg, rgba(255, 255, 255, 1) 0%, rgb(203, 200, 243) 100%);
@@ -13,7 +15,7 @@
     border-radius: 10px;
     background-color: white;
     margin: 1rem auto;
-    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-family:'Inter', 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
 .services .services-heading{
@@ -21,12 +23,14 @@
     margin: 0 auto;
 }
 .services .services-heading h2{
+    font-family:'Poppins', 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
     font-size: 2.5rem;
     color: #333;
     margin-bottom: 10px;
 }
 .services .services-heading p{
     font-size: 1.2rem;
+    line-height: 1.7rem;
     color: #666;
 }
 .services .services-heading a{
@@ -67,6 +71,7 @@
 }
 .services .services-items .services-item p {
     font-size: 1rem;
+    line-height: 1.5rem;
     color: #666;
 }
 @media (max-width: 992px) {

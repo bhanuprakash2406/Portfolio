@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap');
+
 #portfolio {
     background: #ffffff;
     background: linear-gradient(129deg, rgba(255, 255, 255, 1) 0%, rgb(203, 200, 243) 100%);
@@ -13,7 +15,7 @@
     border-radius: 10px;
     background-color: white;
     margin: 1rem auto;
-    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-family:'Inter', 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
 .portfolio-heading {
@@ -22,13 +24,14 @@
     margin: 1rem 0;
 }
 .portfolio-heading h1 {
+    font-family:'Poppins', 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
     font-size: 2.5rem;
     margin-bottom: 20px;
     color: #333;
 }
 .portfolio-heading p {
     font-size: 1.1rem;
-    line-height: 1.6;
+    line-height: 1.6rem;
     color: #555;
     width: 60%;
     margin: 0 auto;
@@ -68,6 +71,7 @@
 }
 .portfolio .portfolio-items .portfolio-item p {
     font-size: 1rem;
+    line-height: 1.5rem;
     color: #555;
     margin: 0;
 }

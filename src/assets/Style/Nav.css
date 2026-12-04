@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap');
+
 body {
     margin: 0;
     padding: 0;
@@ -5,7 +7,7 @@ body {
 }
 .nav{
     display: flex;
-    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-family:'Inter', 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
     justify-content: space-between;
     align-items: center;
     padding: 5px 20px;  
@@ -35,6 +37,7 @@ body {
     color: white;
 }
 .nav .title h1{
+    font-family:'Poppins', 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
     font-size: clamp(1.5rem, 2vw, 2.5rem);
     font-weight: bold;
     margin-right: 20px;
