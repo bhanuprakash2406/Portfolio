@@ -8,35 +8,36 @@ const Services = () => {
         <div className='services-heading'>
           <h2>What I do?</h2>
           <p>
-            I work as a MERN Stack Developer and Data Analyst, building web applications and analyzing data to find useful insights.
-            I develop responsive websites, create backend APIs, manage databases, and build interactive Power BI dashboards.
-            I work with MongoDB, Express.js, React.js, Node.js, Python, MySQL, Excel, and Power BI. I enjoy solving real-world problems through web development and data analysis.
+            I focus on MERN Stack Development, building responsive and user-friendly web applications. 
+            I work with React.js, Node.js, Express.js, and MongoDB to develop frontend interfaces, backend APIs, and database-driven applications. 
+            I also have experience with Python, MySQL, Excel, and Power BI through data analytics training and internship experience. 
+            I enjoy solving problems, learning new technologies, and creating practical solutions.
           </p>
           <a href="mailto:bhanuprakash2606@gmail.com">Say Hello</a>
         </div>
         <div className='services-items'>
           <div className='services-item'>
-            <h3>Data Analysis & Insights</h3>
-            <p>
-              Analyzing data using Python, SQL, Excel, and Pandas. Cleaning data, finding trends, and generating useful insights.
-            </p>
-          </div>
-          <div className='services-item'>
-            <h3>Interactive Dashboards</h3>
-            <p>
-              Creating Power BI dashboards using DAX and Power Query to track KPIs and understand business performance.
-            </p>
-          </div>
-          <div className='services-item'>
             <h3>MERN Stack Development</h3>
             <p>
-              Building responsive and user-friendly web applications using MongoDB, Express.js, React.js, and Node.js.
+              Building responsive web applications using MongoDB, Express.js, React.js, and Node.js.
             </p>
           </div>
           <div className='services-item'>
-            <h3>Performance & Optimization</h3>
+            <h3>Frontend Development</h3>
             <p>
-              Improving application performance, fixing errors, and building reliable solutions with a better user experience.
+              Creating interactive and user-friendly interfaces using React.js, JavaScript, HTML5, and CSS3.
+            </p>
+          </div>
+          <div className='services-item'>
+            <h3>Backend Development</h3>
+            <p>
+              Developing REST APIs, implementing authentication, and managing databases.
+            </p>
+          </div>
+          <div className='services-item'>
+            <h3>Data Analysis</h3>
+            <p>
+              Working with Python, Pandas, MySQL, Excel, and Power BI to clean and analyze data.
             </p>
           </div>
         </div>
