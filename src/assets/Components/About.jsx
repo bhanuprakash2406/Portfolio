@@ -44,16 +44,16 @@ const About = ({ active }) => {
             I am a MERN Stack Developer & Data Analyst
           </h2>
           <p>
-            Hi, I'm Bhanuprakash. I am a MERN Stack Developer and Data Analyst with a Master of Computer Applications (MCA) degree. I enjoy building web applications and working with data to solve real-world problems.
+            I'm an MCA graduate currently pursuing a MERN Stack Developer internship, gaining hands-on experience in full-stack web development.          
           </p>
           <p>
-            As a MERN Stack Developer, I work with MongoDB, Express.js, React.js, and Node.js. I have experience building full-stack applications, creating REST APIs, implementing authentication, managing databases, and developing responsive user interfaces.
+            I work with MongoDB, Express.js, React.js, Node.js, and JavaScript to build web applications and REST APIs.          
           </p>
           <p>
-            As a Data Analyst, I work with Excel, MySQL, Python, Pandas, and Power BI. I have experience cleaning data, analyzing trends, and creating interactive dashboards to present useful insights.
+            I also have 6 months of Data Analyst internship experience, with knowledge of Excel, MySQL, Python, Pandas, and Power BI. I enjoy learning new technologies, solving problems, and continuously improving my technical skills.
           </p>
           <p>
-            I enjoy learning new technologies, improving my development skills, and building practical projects. My goal is to grow as a developer and create useful solutions through technology and data.
+            I believe in learning by building real-world projects and applying my knowledge to practical challenges. My goal is to grow as a skilled software developer and contribute to building useful, reliable applications.
           </p>
           <a href='#portfolio' className={active === 'portfolio' ? 'active' : ''}>
             My Projects
