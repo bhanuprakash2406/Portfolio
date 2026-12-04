@@ -28,30 +28,30 @@ const Process = () => {
         <div className='group'>
           <div className='process-container'>
             <MdOutlineCoPresent className='icon' />
-            <h1>1. Research & Requirements</h1>
+            <h1>1. Research & Planning</h1>
             <p>
-              Understand project goals, user requirements, and business needs. Choose suitable technologies and plan the development approach.
+              Understand project requirements, identify key features, and plan the application structure and development approach.
             </p>
           </div>
           <div className='process-container'>
             <FaFigma className='icon' />
-            <h1>2. Data Analysis & Planning</h1>
+            <h1>2. Frontend Development</h1>
             <p>
-              Collect, clean, and analyze data using Excel, MySQL, and Python to identify trends and useful insights.
+              Build responsive and interactive user interfaces using React.js, JavaScript, HTML5, and CSS3.
             </p>
           </div>
           <div className='process-container'>
             <FaCode className='icon' />
-            <h1>3. Development & Visualization</h1>
+            <h1>3. Backend & Database Development</h1>
             <p>
-              Develop responsive web applications using the MERN stack and create interactive dashboards using Power BI.
+              Develop REST APIs, implement authentication, and manage application data using Node.js, Express.js, and MongoDB.
             </p>
           </div>
           <div className='process-container'>
             <IoRocketOutline className='icon' />
             <h1>4. Testing & Deployment</h1>
             <p>
-              Test applications, fix errors, check responsiveness, and deploy projects for real-world use.
+              Test application functionality, debug errors, improve responsiveness, and deploy applications for real-world use.
             </p>
           </div>
         </div>
